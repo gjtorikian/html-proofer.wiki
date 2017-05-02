@@ -5,7 +5,8 @@ This page lists extensions ("custom classes") that are available for html-proofe
 | Extension                                | Ruby Gem                                 | Quality store |
 | ---------------------------------------- | ---------------------------------------- | ------------- |
 | [mailto-awesome](https://github.com/fulldecent/html-proofer-mailto-awesome) checks that your `mailto:` links include predefined `body` and `subject` parameters | html-proofer-mailto-awesome (not yet published) | ⭐️              |
-| [VnuCheck](https://github.com/svendahlstrand/spelkosmos.se/blob/3f0308a199b4c6761114810b7c9c77d728730f24/lib/vnu.rb) uses the Vnu HTML validator | (not published) | ⭐️              |
+| [VnuCheck](https://github.com/svendahlstrand/spelkosmos.se/blob/master/lib/vnu.rb) uses the Vnu HTML validator | (not published) | ⭐️              |
+| [ValidateCoursePage](https://github.com/Moduleplanner/Moduleplanner.github.io/blob/master/tests/test-html.rb) an example of validating HTML to match specific assumptions | (not published, not reusable) | ⭐️              |
 
 *Quality legend:*
 
