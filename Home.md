@@ -5,5 +5,5 @@ This wiki exists to document best practices with HTML Proofer and discuss extens
 ## Links
 
 * [Extensions ("custom classes")](Extensions-(custom-classes))
-* How to make an extension [TO CREATE PAGE]
+* [How to make an extension](How-to-make-a-custom-class) for any type of check you want
 * How to configure Typhoeus [TO CREATE PAGE]
