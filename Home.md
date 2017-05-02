@@ -4,6 +4,6 @@ This wiki exists to document best practices with HTML Proofer and discuss extens
 
 ## Links
 
-* [Extensions ("custom classes")](Extensions-(custom-classes))
+* [Extensions ("custom classes")](Extensions-(custom-classes)) that you can use today
 * [How to make an extension](How-to-make-a-custom-class) for any type of check you want
 * [How to configure Typhoeus](How-to-configure-Typhoeus) to customize html-proofer behavior
