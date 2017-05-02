@@ -1,0 +1,32 @@
+Typhoeus is responsible for the HTTP connection. We can configure much of html-proofers' behavior by configuring Typhoeus. For all of these configurations you will need to call html-proofer from Ruby and you cannot do this using the command-line version of the program.
+
+TODO: Link to Typhoeus ruby documentation.
+
+# Simple html-proofer ruby example:
+
+```ruby
+TODO MAKE THIS A REAL RUBY FILE
+
+# Normal way to run
+HTML::Proofer.new("out/").run
+
+# How to run with Typhoeus changes
+typhoeus_configuration = { 
+  :timeout => 10,
+  :verbose => true 
+}
+HTML::Proofer.new("out/", {:typhoeus => typhoeus_configuration}).run
+```
+
+TODO: Explain how someone who never used ruby before can get this to run.
+
+# Add request timeouts
+
+This will log timeout failures and stop the connection attempt if no connection is made within 10 seconds.
+
+```ruby
+typhoeus_configuration = { 
+  :timeout => 10,
+  :verbose => true 
+}
+```
