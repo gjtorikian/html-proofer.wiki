@@ -1,4 +1,4 @@
-# HTML Proofer Wiki
+# HTMLProofer Wiki
 
 This wiki exists to document best practices with HTML Proofer and discuss extensions to the project which are out of scope of the project itself.
 
