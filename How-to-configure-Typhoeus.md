@@ -30,3 +30,25 @@ typhoeus_configuration = {
   :verbose => true 
 }
 ```
+
+# Support HTTP authentication
+
+```ruby
+:domain_auth => { "github.com" => {
+  :type => :header,
+  :template => "Bearer %token%",
+  :values => {
+    :token => ENV['MACHINE_USER_TOKEN']
+  }
+} }
+```
+
+```ruby
+:domain_auth => { "oldsite.com" => {
+  :type => :basic,
+  :values => {
+    :username => ENV['MACHINE_USERNAME'],
+    :password => ENV['MACHINE_PASSWORD']
+  }
+} }
+```
