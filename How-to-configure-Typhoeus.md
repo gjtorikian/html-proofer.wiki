@@ -1,6 +1,6 @@
 Typhoeus is responsible for the HTTP connection. We can configure much of html-proofers' behavior by configuring Typhoeus. For all of these configurations you will need to call html-proofer from Ruby and you cannot do this using the command-line version of the program.
 
-TODO: Link to Typhoeus ruby documentation.
+[Read Typhoeus documentation here.](http://www.rubydoc.info/github/typhoeus/typhoeus/frames/Typhoeus)
 
 # Simple html-proofer ruby example:
 
