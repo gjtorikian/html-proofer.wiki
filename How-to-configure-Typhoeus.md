@@ -20,6 +20,8 @@ HTML::Proofer.new("out/", {:typhoeus => typhoeus_configuration}).run
 
 TODO: Explain how someone who never used ruby before can get this to run.
 
+TODO: Explain how someone like @ilg-ul can get this working on Travis, see https://github.com/gjtorikian/html-proofer/issues/376
+
 # Add request timeouts
 
 This will log timeout failures and stop the connection attempt if no connection is made within 10 seconds.
