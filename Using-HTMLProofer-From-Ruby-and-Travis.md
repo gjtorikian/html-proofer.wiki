@@ -8,6 +8,10 @@ Let's review, here is the stupid, easy way to use HTMLProofer on Travis for an H
 language: ruby
 before_install:
  - export NOKOGIRI_USE_SYSTEM_LIBRARIES=true
+addons:
+  apt:
+    packages:
+    - libcurl4-openssl-dev # required to avoid SSL errors
 script:
  - gem install html-proof && htmlproof .
 ```
@@ -70,6 +74,11 @@ cache:
 env:
   global:
   - NOKOGIRI_USE_SYSTEM_LIBRARIES=true # speeds up installation of html-proofer
+
+addons:
+  apt:
+    packages:
+    - libcurl4-openssl-dev # required to avoid SSL errors
 
 sudo: false # route your build to the container-based infrastructure for a faster build
 ```
